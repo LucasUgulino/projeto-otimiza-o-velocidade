@@ -1,0 +1,100 @@
+{
+  "dataset_source": "OBD-2 Vehicular Dataset Trace (Itabira-MG)",
+  "filter_description": "Vehicle == 2, Scenary == 7 (rodovi\u00e1rio), 25 <= speed_kmh <= 108, 1 < l_per_100km <= 30, mediana em bins de 5 km/h (n >= 50)",
+  "total_clean_rows": 30526,
+  "bins_used": 17,
+  "r2_binned": 0.4515,
+  "coefficients": {
+    "k1": 1.0000000183162605e-05,
+    "k2": -0.0017558701740357928,
+    "k3": 0.15092610621950314,
+    "k4": 0.10000000413643655
+  },
+  "binned_points": [
+    {
+      "speed_kmh": 27.0,
+      "consumption_l_per_km": 0.1155,
+      "n_points": 890
+    },
+    {
+      "speed_kmh": 32.0,
+      "consumption_l_per_km": 0.08960000000000001,
+      "n_points": 894
+    },
+    {
+      "speed_kmh": 37.0,
+      "consumption_l_per_km": 0.08810000000000001,
+      "n_points": 1169
+    },
+    {
+      "speed_kmh": 42.0,
+      "consumption_l_per_km": 0.0877,
+      "n_points": 1415
+    },
+    {
+      "speed_kmh": 47.0,
+      "consumption_l_per_km": 0.0975,
+      "n_points": 2055
+    },
+    {
+      "speed_kmh": 52.0,
+      "consumption_l_per_km": 0.1056,
+      "n_points": 3011
+    },
+    {
+      "speed_kmh": 57.0,
+      "consumption_l_per_km": 0.1043,
+      "n_points": 3815
+    },
+    {
+      "speed_kmh": 62.0,
+      "consumption_l_per_km": 0.0996,
+      "n_points": 3920
+    },
+    {
+      "speed_kmh": 67.0,
+      "consumption_l_per_km": 0.0872,
+      "n_points": 3310
+    },
+    {
+      "speed_kmh": 72.0,
+      "consumption_l_per_km": 0.0799,
+      "n_points": 2919
+    },
+    {
+      "speed_kmh": 77.0,
+      "consumption_l_per_km": 0.07665,
+      "n_points": 2396
+    },
+    {
+      "speed_kmh": 82.0,
+      "consumption_l_per_km": 0.0658,
+      "n_points": 1802
+    },
+    {
+      "speed_kmh": 87.0,
+      "consumption_l_per_km": 0.0698,
+      "n_points": 1160
+    },
+    {
+      "speed_kmh": 92.0,
+      "consumption_l_per_km": 0.0718,
+      "n_points": 797
+    },
+    {
+      "speed_kmh": 97.0,
+      "consumption_l_per_km": 0.0732,
+      "n_points": 505
+    },
+    {
+      "speed_kmh": 102.0,
+      "consumption_l_per_km": 0.0727,
+      "n_points": 293
+    },
+    {
+      "speed_kmh": 107.0,
+      "consumption_l_per_km": 0.0759,
+      "n_points": 175
+    }
+  ]
+}

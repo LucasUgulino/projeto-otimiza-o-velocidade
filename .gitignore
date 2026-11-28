@@ -1,0 +1,24 @@
+# Python / Back-end
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Banco de dados local
+data/simulations.db
+
+# Dataset bruto (~99 MB) — a amostra leve data/obd_sample_clean.csv pode subir normalmente
+Dataset.csv
+Cópia de Projeto 2 Bimestre.pdf
+dataset-columns.pdf
+Divisao_de_Tarefas_Projeto_2_Bimestre.pdf
+
+# Front-end (React / Vite)
+frontend/node_modules/
+frontend/dist/
+.env
+.env.local
+
+# Sistema / Editor
+.DS_Store
+.vscode/
